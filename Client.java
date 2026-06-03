@@ -5,4 +5,6 @@ public class Client extends Persoana {
         super(nume, cnp);
         this.numarPermis = numarPermis;
     }
+
+    public String getNumarPermis() { return numarPermis; }
 }

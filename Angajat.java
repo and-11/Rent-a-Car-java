@@ -7,4 +7,7 @@ public class Angajat extends Persoana {
         this.salariu = salariu;
         this.functie = functie;
     }
+
+    public double getSalariu() { return salariu; }
+    public String getFunctie() { return functie; }
 }

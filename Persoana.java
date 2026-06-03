@@ -8,4 +8,5 @@ public abstract class Persoana {
     }
     
     public String getNume() { return nume; }
+    public String getCnp() { return cnp; }
 }

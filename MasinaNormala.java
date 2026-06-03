@@ -5,4 +5,9 @@ public class MasinaNormala extends Masina {
         super(numar, marca, pret);
         this.consumCombustibil = consum;
     }
+
+    public double getConsumCombustibil()
+    {
+        return consumCombustibil;
+    }
 }

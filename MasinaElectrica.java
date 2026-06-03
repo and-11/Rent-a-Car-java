@@ -5,4 +5,9 @@ public class MasinaElectrica extends Masina {
         super(numar, marca, pret);
         this.autonomieBaterie = autonomie;
     }
+
+    public int getAutonomieBaterie()
+    {
+        return autonomieBaterie;
+    }
 }

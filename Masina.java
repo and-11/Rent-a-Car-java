@@ -1,3 +1,5 @@
+
+
 public abstract class Masina implements Comparable<Masina> {
     protected String numarInmatriculare;
     protected String marca;
@@ -15,6 +17,10 @@ public abstract class Masina implements Comparable<Masina> {
 
     public double getPretPeZi() { return pretPeZi; }
     
+    public String getMarca() { return marca; }
+
+    
+
     public boolean isDisponibila() { return disponibila; }
     
     public void setDisponibila(boolean disponibila) { this.disponibila = disponibila; }
@@ -28,4 +34,5 @@ public abstract class Masina implements Comparable<Masina> {
     public String toString() {
         return marca + " (" + numarInmatriculare + ") - " + pretPeZi + " RON/zi";
     }
+
 }
